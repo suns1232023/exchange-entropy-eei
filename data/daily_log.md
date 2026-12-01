@@ -903,3 +903,18 @@ Automated metrics logged by GitHub Actions CI/CD Pipeline.
 | Sample Size | `30` |
 
 ---
+
+## 📈 Daily EEI Calculation Log (2026-12-01 15:25:17)
+
+| Metric | Value |
+| :--- | :--- |
+| **Execution Timestamp** | `2026-12-01 15:25:17` |
+| **Exchange Entropy Index ($EEI$)** | **`0.7691`** |
+| **Current Market Phase** | **`Phase I: High-EEI`** |
+| **Phase Description** | Fundamental-driven price formation; fully aligned with Efficient Market Hypothesis (EMH). |
+| $\text{Cov}(\Delta F, \Delta P)$ | `0.000284` |
+| $\text{Cov}(\Delta N, \Delta P)$ | `-7.4e-05` |
+| $\text{Var}(\Delta P)$ | `0.000465` |
+| Sample Size | `30` |
+
+---
