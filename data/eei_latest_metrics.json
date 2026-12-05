@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04 00:41:51",
-  "date": "2026-12-04",
-  "eei_value": 0.6255,
-  "regime": "Phase II: Transitional",
-  "regime_description": "Mixed regime with heightened volatility; aligns with Adaptive Markets Hypothesis (AMH).",
-  "cov_fundamental_price": 0.000165,
-  "cov_narrative_price": -4.4e-05,
-  "var_price": 0.000335,
+  "timestamp": "2026-12-05 07:03:41",
+  "date": "2026-12-05",
+  "eei_value": 0.0686,
+  "regime": "Boundary State",
+  "regime_description": "Neutral equilibrium; fundamental signals and narrative noise contribute equally.",
+  "cov_fundamental_price": 0.000298,
+  "cov_narrative_price": 0.000263,
+  "var_price": 0.000503,
   "sample_size": 30
 }
