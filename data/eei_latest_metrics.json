@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-05 07:03:41",
-  "date": "2026-12-05",
-  "eei_value": 0.0686,
-  "regime": "Boundary State",
-  "regime_description": "Neutral equilibrium; fundamental signals and narrative noise contribute equally.",
-  "cov_fundamental_price": 0.000298,
-  "cov_narrative_price": 0.000263,
-  "var_price": 0.000503,
+  "timestamp": "2026-12-06 06:53:14",
+  "date": "2026-12-06",
+  "eei_value": 0.7504,
+  "regime": "Phase I: High-EEI",
+  "regime_description": "Fundamental-driven price formation; fully aligned with Efficient Market Hypothesis (EMH).",
+  "cov_fundamental_price": 0.000195,
+  "cov_narrative_price": -3.3e-05,
+  "var_price": 0.000304,
   "sample_size": 30
 }
