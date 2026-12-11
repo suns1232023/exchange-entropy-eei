@@ -1038,3 +1038,18 @@ Automated metrics logged by GitHub Actions CI/CD Pipeline.
 | Sample Size | `30` |
 
 ---
+
+## 📈 Daily EEI Calculation Log (2026-12-11 14:33:34)
+
+| Metric | Value |
+| :--- | :--- |
+| **Execution Timestamp** | `2026-12-11 14:33:34` |
+| **Exchange Entropy Index ($EEI$)** | **`0.503`** |
+| **Current Market Phase** | **`Phase II: Transitional`** |
+| **Phase Description** | Mixed regime with heightened volatility; aligns with Adaptive Markets Hypothesis (AMH). |
+| $\text{Cov}(\Delta F, \Delta P)$ | `0.000135` |
+| $\text{Cov}(\Delta N, \Delta P)$ | `-5e-06` |
+| $\text{Var}(\Delta P)$ | `0.000278` |
+| Sample Size | `30` |
+
+---
