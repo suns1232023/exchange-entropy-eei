@@ -82,3 +82,4 @@ timestamp,date,eei_value,regime,cov_fundamental_price,cov_narrative_price,var_pr
 2026-12-19 04:41:37,2026-12-19,0.4954,Phase II: Transitional,0.000254,3.8e-05,0.000437,30
 2026-12-20 04:30:04,2026-12-20,0.2039,Boundary State,0.000188,0.00012,0.000331,30
 2026-12-21 04:56:40,2026-12-21,0.5762,Phase II: Transitional,0.000216,2.6e-05,0.00033,30
+2026-12-22 06:13:40,2026-12-22,0.8639,Phase I: High-EEI,0.000247,-0.000155,0.000465,30
