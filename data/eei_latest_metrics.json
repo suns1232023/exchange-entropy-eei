@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-31 05:48:36",
-  "date": "2026-12-31",
-  "eei_value": 0.6622,
-  "regime": "Phase II: Transitional",
-  "regime_description": "Mixed regime with heightened volatility; aligns with Adaptive Markets Hypothesis (AMH).",
-  "cov_fundamental_price": 0.000287,
-  "cov_narrative_price": 3e-06,
-  "var_price": 0.000429,
+  "timestamp": "2027-01-01 06:10:32",
+  "date": "2027-01-01",
+  "eei_value": 0.8036,
+  "regime": "Phase I: High-EEI",
+  "regime_description": "Fundamental-driven price formation; fully aligned with Efficient Market Hypothesis (EMH).",
+  "cov_fundamental_price": 0.00024,
+  "cov_narrative_price": -1e-05,
+  "var_price": 0.000311,
   "sample_size": 30
 }
