@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01 06:10:32",
-  "date": "2027-01-01",
-  "eei_value": 0.8036,
+  "timestamp": "2027-01-02 05:38:59",
+  "date": "2027-01-02",
+  "eei_value": 0.8001,
   "regime": "Phase I: High-EEI",
   "regime_description": "Fundamental-driven price formation; fully aligned with Efficient Market Hypothesis (EMH).",
-  "cov_fundamental_price": 0.00024,
-  "cov_narrative_price": -1e-05,
-  "var_price": 0.000311,
+  "cov_fundamental_price": 0.000189,
+  "cov_narrative_price": -2e-05,
+  "var_price": 0.000261,
   "sample_size": 30
 }
